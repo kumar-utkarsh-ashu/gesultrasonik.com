@@ -13,6 +13,7 @@
 - **Version 1.9 (2026-11-26):** Aligned `ProductCard.tsx` and `Footer.tsx` to neutral charcoal (`#1A1A1A`) industrial styling and verified production build.
 - **Version 2.0 (2026-11-26):** Homepage-only client preview release (`gesultrasonikcom.vercel.app`). Kept all secondary page files intact on disk, added `redirects()` in `next.config.ts` to hide secondary routes, and updated all navigation, dropdowns, and CTAs to anchor smoothly to homepage sections (`#urunler`, `#prosesler`, `#videolar`, `#teklif`).
 - **Version 2.1 (2026-11-26):** Added `.gitignore` to exclude `node_modules/`, `.next/`, `out/`, `.env*`, and `.DS_Store` from Git tracking.
+- **Version 2.2 (2026-11-26):** Added `vercel.json` (`"framework": "nextjs"`) to ensure Vercel always detects Next.js and avoids `404 NOT_FOUND` when a repo is connected before the first code push.
 
 ---
 
